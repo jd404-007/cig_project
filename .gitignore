@@ -1,0 +1,18 @@
+# PyTorch Model Weights
+/models/
+*.pt
+*.pth
+
+# Datasets (Replace with your actual folder name if different)
+/data/
+/dataset/
+/images/
+*.png
+*.jpg
+*.jpeg
+
+# Mac & Jupyter Junk
+.DS_Store
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
